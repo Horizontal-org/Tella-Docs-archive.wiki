@@ -1,6 +1,6 @@
-# Archive for Community Development Meetings
+# Archive for Tella Community Meetings
 
-Our community activity is during our community development meetings. You can access the meeting notes from these meetings below: 
+Please join us for our community meetings, held monthly. You can access the meeting notes from these meetings below: 
 
 
 ## October 22, 2020
