@@ -1,4 +1,4 @@
-# Welcome to the Tella-Android!
+# Welcome to Tella!
 
 Tella is an open-source project that anyone in the community can use, improve, and enjoy. All are welcome, so please join us! 
 You can get involved by contributing to any of the Tella repositories or by simply joining our community meetings.
