@@ -8,9 +8,9 @@ You can get involved by contributing to any of the Tella repositories or by simp
 ### Community Development 
 Tella Community meetings are held on the third Thursday of every month. 
 
-> Our next community meeting will be held:  **November 19th at 2PM GMT (7AM PST / 10AM EST)** 
+> Our next community meeting will be held:  **December 17th at 2PM GMT (7AM PST / 10AM EST)** 
 
-The meeting will be held at this [meeting location](https://us02web.zoom.us/j/89895144942). Click [here](http://evt.mx/weTzotLh) to add the event to your calendar.
+The meeting will be held at this [meeting location](https://us02web.zoom.us/j/89895144942). Click [here](https://evt.mx/sijAkTLw) to add the event to your calendar.
 
 
 ### Contact Us
